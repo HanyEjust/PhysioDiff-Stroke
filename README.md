@@ -104,6 +104,4 @@ Step 5 and 6 need only the files already in `results/` and take about one minute
 
 Code: MIT licence (see `LICENSE`). Please cite the manuscript and the Zenodo archive (see `CITATION.cff`).
 
-## Note for the GitHub copy
 
-To keep the repository small, the large prediction files in `results/` are stored gzip-compressed (`*.csv.gz`). Run `gunzip results/*.csv.gz` before executing steps 5-6 above. The complete, uncompressed package is archived on Zenodo ([ZENODO_DOI]).
