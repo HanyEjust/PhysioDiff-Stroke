@@ -1,0 +1,99 @@
+{
+ "DF-1": {
+  "grouped": {
+   "Age": 0.7634144697760656,
+   "BMI": 0.17260663010557675,
+   "Avg. glucose": 0.1386478322112615,
+   "Smoking status": 0.07209388521959155,
+   "Work type": 0.05018989914023931,
+   "Gender": 0.03920738272952594,
+   "Heart disease": 0.02487274908250378,
+   "Ever married": 0.02219165344941451,
+   "Hypertension": 0.021388683055403045,
+   "Residence type": 0.021250557086434783
+  },
+  "indicator": {
+   "age": 0.7634144697760656,
+   "bmi": 0.17260663010557675,
+   "avg_glucose_level": 0.1386478322112615,
+   "heart_disease": 0.02487274908250378,
+   "smoking_status=never smoked": 0.024100933690224924,
+   "ever_married=No": 0.02219165344941451,
+   "hypertension": 0.021388683055403045,
+   "Residence_type=Rural": 0.021250557086434783,
+   "gender=Male": 0.020689529735371814,
+   "gender=Female": 0.018517852994154125,
+   "smoking_status=formerly smoked": 0.017696332272296677,
+   "smoking_status=missing": 0.016474776377875686
+  }
+ },
+ "NHANES": {
+  "grouped": {
+   "Age": 1.050508371526774,
+   "Employment": 0.4479513900961026,
+   "Education": 0.4015927918977862,
+   "Height": 0.3832806975274722,
+   "Alcohol frequency": 0.36332682461930016,
+   "BMI": 0.3601544662367189,
+   "Weight": 0.35545277024386795,
+   "Sleep duration": 0.31214249108461195,
+   "Smoking status": 0.2938804161680566,
+   "High cholesterol (self-rep.)": 0.267960964816081,
+   "Hypertension": 0.2311833317213249,
+   "Race/ethnicity": 0.18803158921878751,
+   "Marital status": 0.16402783638856322,
+   "Diabetes": 0.10871918024592177,
+   "Thyroid problem": 0.09391006099159573,
+   "Heart attack": 0.09338452389432086,
+   "Gender": 0.08816309288752172,
+   "Kidney disease": 0.06821534292138196,
+   "Cancer": 0.05278385199536258,
+   "Coronary heart disease": 0.050984247290515004,
+   "Congestive heart failure": 0.031213060048480044,
+   "Angina": 0.02913573397578591,
+   "Liver condition": 0.02853650288918226
+  },
+  "indicator": {
+   "age": 1.050508371526774,
+   "height_cm": 0.3832806975274722,
+   "bmi": 0.3601544662367189,
+   "weight_kg": 0.35545277024386795,
+   "sleep_duration_hours": 0.31214249108461195,
+   "employment_status=Unemployed": 0.2925445264220415,
+   "high_cholesterol": 0.267960964816081,
+   "hypertension": 0.2311833317213249,
+   "education=College grad": 0.18428337516891805,
+   "smoking_status=Never Smoked": 0.1772561255278084,
+   "employment_status=Employed": 0.1554068636740611,
+   "diabetes": 0.10871918024592177
+  }
+ },
+ "DF-2": {
+  "grouped": {
+   "Age": 2.2438231588630546,
+   "BMI": 0.6350853457984089,
+   "Avg. glucose": 0.5641323840898147,
+   "Smoking status": 0.2544272004828063,
+   "Work type": 0.16507667117606106,
+   "Gender": 0.1150014065901598,
+   "Hypertension": 0.10179448429299895,
+   "Residence type": 0.09491984036715005,
+   "Ever married": 0.09169540106592061,
+   "Heart disease": 0.04231006374945006
+  },
+  "indicator": {
+   "age": 2.2438231588630546,
+   "bmi": 0.6350853457984089,
+   "avg_glucose_level": 0.5641323840898147,
+   "gender=Female": 0.1150014065901598,
+   "smoking_status=never smoked": 0.1056606979691774,
+   "hypertension": 0.10179448429299895,
+   "Residence_type=Rural": 0.09491984036715005,
+   "ever_married=No": 0.09169540106592061,
+   "smoking_status=smokes": 0.06480802969864587,
+   "work_type=Self-employed": 0.05728889071685295,
+   "smoking_status=formerly smoked": 0.051846244779846035,
+   "work_type=Private": 0.04813520833206713
+  }
+ }
+}

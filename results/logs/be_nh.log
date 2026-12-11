@@ -1,0 +1,11 @@
+fold 1: members (0, 1) xgb 4,300,10 AUC 75.4 PR-AUC 17.1 F1 19.6
+fold 2: members (0, 2) xgb 2,300,10 AUC 88.4 PR-AUC 29.5 F1 30.4
+fold 3: members (0, 2) xgb 3,300,10 AUC 79.3 PR-AUC 14.6 F1 21.4
+fold 4: members (0, 2) xgb 2,700,10 AUC 84.0 PR-AUC 21.4 F1 24.7
+fold 5: members (0,) xgb 3,300,10 AUC 76.6 PR-AUC 16.9 F1 12.1
+fold 6: members (0, 2) xgb 3,300,1 AUC 83.3 PR-AUC 25.3 F1 29.2
+fold 7: members (0, 2) xgb 4,300,10 AUC 87.6 PR-AUC 21.7 F1 33.0
+fold 8: members (0,) xgb 2,300,1 AUC 80.8 PR-AUC 16.2 F1 26.7
+fold 9: members (0, 2) xgb 3,300,10 AUC 81.4 PR-AUC 16.5 F1 20.5
+fold 10: members (0,) xgb 3,300,1 AUC 80.7 PR-AUC 13.6 F1 18.7
+NHANES BEST EFFORT  AUC 81.8±4.2  PR-AUC 19.3±5.1  F1 23.6±6.4  Recall 35.7±12.5  Precision 18.0±4.7

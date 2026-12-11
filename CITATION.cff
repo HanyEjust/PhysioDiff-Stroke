@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it together with the manuscript."
+title: "PhysioDiff-Stroke: code, out-of-fold predictions, results and figures"
+type: software
+authors:
+  - family-names: Ibrahim
+    given-names: Dina M.
+  - family-names: El-Ghaish
+    given-names: Hany
+license: MIT
+keywords: [stroke, diffusion model, data augmentation, class imbalance, calibration, uncertainty]
+repository-code: "[GITHUB_URL]"
+doi: "[ZENODO_DOI]"
