@@ -2,8 +2,8 @@
 
 Reproducibility package for the manuscript *PhysioDiff-Stroke: Physiology-Guided Diffusion Augmentation with Dual-View Fusion for Stroke-Status Classification under Cross-Validation with Training-Only Augmentation* (Ibrahim and El-Ghaish; submitted to Frontiers in Medicine).
 
-* GitHub: [GITHUB_URL]
-* Zenodo archive (DOI): [ZENODO_DOI]
+* GitHub: [[GITHUB_URL](https://github.com/HanyEjust/PhysioDiff-Stroke/)]
+
 
 ## What is in this package
 
